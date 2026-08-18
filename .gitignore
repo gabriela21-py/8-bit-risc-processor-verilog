@@ -1,0 +1,21 @@
+# Xilinx Vivado generated files
+*.jou
+*.log
+*.str
+*.dcp
+*.wdb
+*.pb
+
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.ip_user_files/
+*.hw/
+*.srcs/
+
+# Temporary files
+*~
+*.swp
+.DS_Store
